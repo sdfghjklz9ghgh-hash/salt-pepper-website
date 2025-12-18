@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <title>About Us</title>
+    <style>
+        * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+/* Header Styles */
+
+#c2 {
+    color: #ffffff;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 100px;
+            text-align: center;
+            margin: 0;
+    text-shadow: 10px 10px 10px rgb(62, 32, 32);
+}
+
+h3 {
+    text-align: top;
+    color: #555;
+    font-size: 1.5em;
+    padding: 0px;
+}
+
+header {
+  background: #3e1d1d;  /* أخضر داكن — يمكن تغييره حسب ذوقك */
+  color: white;
+  padding: 10px 0;
+}
+
+header .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.container {
+    display: flex;
+}
+
+header .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+nav ul li a:hover {
+  color: #3e1d1d; /* لون hover — ذهبي فاتح */
+}
+.container li a:hover {
+            background-color: #b68b6d;
+            transform: scale(1.1);
+        }
+
+
+        .menu {
+            list-style-type: none;
+            margin: 0;
+            padding-top: 0px;
+            overflow: hidden;
+            background-color: #333;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        .menu li { display: inline; }
+        .menu li a {
+            display: inline-block;
+            color: rgb(255, 255, 255);
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        .menu li a:hover {
+            background-color: #d2691e;
+            transform: scale(1.1);
+        }
+
+        #f1{
+            color: #bdbdbb;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 250px;
+            text-align: center;
+            margin: 0;
+            text-shadow: 10px 10px 10px rgba(1, 1, 1, 0.37);
+
+        animation: spinFade 2s alternate;
+}
+
+@keyframes spinFade {
+    0% {
+        opacity: 0;
+        transform: rotate(0deg) scale(0.5);
+    }
+    100% {
+        opacity: 1;
+        transform: rotate(0deg) scale(1);
+    }
+}
+        #f2{
+            color: #0b0b0b;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 50px;
+            text-align: left;
+            margin: 0;
+            text-shadow: 10px 10px 10px rgba(255, 244, 244, 0.37);
+        }
+#f3{
+    color: #0b0b0b;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 25px;
+            text-align: left;
+            margin: 0;
+}
+        
+        #c2{ background-color:url('v.jpg');
+            background-size: cover;                  /* عشان تكبر الصورة وتغطي الـ div كله */
+    background-position: center;             /* تحط الصورة في المنتصف */
+    background-repeat: no-repeat;
+    padding: 120px;
+            
+        }
+        #c3{border-radius: 30px;
+            background-color: #bdbdbb;
+            padding: 50px;
+            width: 800px;
+            margin: auto;
+            
+        }
+        body{
+    margin: 0px;;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 12px 18px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+    font-weight: bold;
+}
+
+/* تأثير hover */
+nav ul li a:hover {
+    background-color: #d2691e;   /* اللون لما تقفي عليه */
+    transform: scale(1.15);      /* يكبر شوية */
+    color: white;                /* يفضل اللون أبيض */
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3); /* لمعان بسيط */
+}
+header {
+    background: #3e1d1d;
+    padding: 10px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+#datetime {
+    position: fixed;          /* ⛔ مش هينزل مع الاسكرول */
+    top: 90px;
+    left: 50%;
+    transform: translateX(-175%);
+
+    padding: 12px 30px;
+    margin-top: -40px;
+    
+
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+
+    color: #ffffff;
+    background: rgba(59, 29, 29, 0.95);
+
+    border-radius: 999px;     /* الشكل البيضاوي */
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+
+    z-index: 1000;
+}
+
+
+
+@keyframes floatGlow {
+    from {
+        transform: translateX(-50%) scale(1);
+        box-shadow: 0px 10px 25px rgba(0,0,0,0.25);
+    }
+    to {
+        transform: translateX(-50%) scale(1.05);
+        box-shadow: 0px 14px 35px rgba(210, 105, 30, 0.45);
+    }
+}
+
+/* 🔝 Go To Top */
+#goTop {
+    position: fixed;
+    bottom: 30px;
+    right: 25px;
+    width: 55px;
+    height: 55px;
+
+    background: linear-gradient(135deg, #3e1d1d, #6b3b3b);
+    color: white;
+    border: none;
+    border-radius: 50%;
+
+    font-size: 20px;
+    cursor: pointer;
+    display: none;
+
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+    z-index: 1000;
+}
+
+#goTop:hover {
+    background: linear-gradient(135deg, #d2691e, #ff8c42);
+    transform: scale(1.15);
+}
+
+/* 🔻 Go To Bottom */
+#goBottom {
+    position: fixed;
+    top: 120px;
+    right: 25px;
+    width: 55px;
+    height: 55px;
+
+    background: linear-gradient(135deg, #3e1d1d, #6b3b3b);
+    color: white;
+    border: none;
+    border-radius: 50%;
+
+    font-size: 20px;
+    cursor: pointer;
+
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+    z-index: 1000;
+}
+
+#goBottom:hover {
+    background: linear-gradient(135deg, #d2691e, #ff8c42);
+    transform: scale(1.15);
+}
+/*fooootr*/
+.modern-footer {
+    background: linear-gradient(135deg, #2b1313, #3e1d1d);
+    color: #eee;
+    padding-top: 60px;
+    margin-top: auto;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+ #aa,#ac,#ab,#ad{
+    color: #ffcc7a;
+    margin-bottom: 15px;
+    font-size: 20px;
+ }
+
+
+.footer-col p,
+.footer-col a {
+    color: #ddd;
+    font-size: 15px;
+    line-height: 1.8;
+    text-decoration: none;
+    display: block;
+}
+
+.footer-col a:hover {
+    color: #ff8c42;
+    transform: translateX(5px);
+    transition: 0.3s;
+}
+
+.social-icons i {
+    margin-right: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    color: #ffcc7a;
+    transition: 0.3s;
+}
+
+.social-icons i:hover {
+    color: #ff8c42;
+    transform: scale(1.2);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 14px;
+    color: #ccc;
+}
+    </style>
+</head>
+<body background="v.jpg" >
+
+   <header>
+    <main>
+  <div class="container">
+    <div class="logo">Salt&amp;Pepper</div>
+    <nav>
+      <ul >
+    <li><a href="index.html">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="aboutus.html">About Us</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="chekbox.html">📞Order </a></li>
+      <li><a href="contactus.html">Contact Us</a></li>
+</ul>
+    </nav>
+  </div>
+</header>
+
+<p id="datetime">
+    <i class="fa-regular fa-clock"></i>
+</p>
+    <div id="c2">
+        
+
+        
+            <h1 id="f1">About Us</h1>
+            <br>
+            <br>
+            <br>
+
+
+
+        
+    </div>
+
+    <div id="c3">
+        <h2 id="f2">Our Story</h2>
+    <p id="f3">
+        Our story began with a simple idea: to bring the taste of home to students living away from their families. 
+        As a group of friends who once missed the comfort of homemade meals, we decided to open a small kitchen 
+        that serves authentic, home-cooked food. Every dish we make is prepared with care, just like mom used to, 
+        to give our customers a little slice of home with every bite. At our restaurant, it’s not just about food—
+        it’s about comfort, memories, and the warmth of home, no matter where you are.
+    </p>
+    </div>
+    </main>
+    <footer class="modern-footer">
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h3 id="ad">Salt & Pepper</h3>
+            <p>Fine dining experience with delicious flavors and cozy atmosphere.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4 id="aa">Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="contactus.html">Contact</a>
+            <a href="chekbox.html">📞Order</a>
+        </div>
+
+        <div class="footer-col">
+            <h4 id="ac">Contact</h4>
+            <p><i class="fa-solid fa-phone"></i> +20 123 456 789</p>
+            <p><i class="fa-solid fa-location-dot"></i> Cairo, Egypt</p>
+        </div>
+
+        <div class="footer-col">
+            <h4 id="ab">Follow Us</h4>
+            <div class="social-icons">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+        </div>
+
+    </div>
+    <div class="footer-bottom">
+        © 2025 Salt & Pepper | All Rights Reserved
+    </div>
+    </footer>
+<script>
+    function updateDateTime() {
+    const now = new Date();
+    const options = {
+        weekday: 'long',
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit'
+    };
+
+    document.getElementById("datetime").textContent =
+        now.toLocaleString("en-US", options);
+}
+
+setInterval(updateDateTime, 1000);
+updateDateTime();
+</script>
+!-- ✅ كود التاريخ والوقت -->
+<script>
+function updateDateTime() {
+    const now = new Date();
+    const options = {
+        weekday: 'long',
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit'
+    };
+
+    document.getElementById("datetime").textContent =
+        now.toLocaleString("en-US", options);
+}
+
+setInterval(updateDateTime, 1000);
+updateDateTime();
+</script>
+
+<script src="script.js"></script>
+<!-- ⬆️ Go To Top -->
+<button id="goTop" title="Go to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- ⬇️ Go To Bottom -->
+<button id="goBottom" title="Go to bottom">
+    <i class="fa-solid fa-arrow-down"></i>
+</button>
+<script>
+const goTopBtn = document.getElementById("goTop");
+const goBottomBtn = document.getElementById("goBottom");
+
+// إظهار زرار Go Top عند النزول
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 300) {
+        goTopBtn.style.display = "block";
+    } else {
+        goTopBtn.style.display = "none";
+    }
+});
+
+// Go To Top (حل نهائي)
+goTopBtn.addEventListener("click", function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+// Go To Bottom
+goBottomBtn.addEventListener("click", function () {
+    window.scrollTo({
+        top: document.documentElement.scrollHeight,
+        behavior: "smooth"
+    });
+});
+</script>
+<script src="script.js">mmmm</script>
+
+</body>
+</html>

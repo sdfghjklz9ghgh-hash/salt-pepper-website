@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* Header Styles */
+    header {
+        background: #3e1d1d;
+        color: white;
+        padding: 10px 0;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    header .container2 {
+        width: 90%;
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .container2 {
+        display: flex;
+    }
+    header .logo {
+        font-size: 24px;
+        font-weight: bold;
+    }
+    nav ul {
+        list-style: none;
+        display: flex;
+    }
+    nav ul li {
+        margin-left: 20px;
+    }
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        padding: 12px 18px;
+        border-radius: 8px;
+        transition: 0.3s ease;
+        font-weight: bold;
+    }
+    nav ul li a:hover {
+        background-color: #d2691e;
+        transform: scale(1.15);
+        color: white;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    }
+
+    /* Title Animation */
+    #c2{
+        color: #bdbdbb;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: 90px;
+        text-align: center;
+        margin: 0;
+        margin-top: 80px;
+        text-shadow: 10px 10px 10px rgba(1, 1, 1, 0.37);
+        animation: spinFade 2s alternate;
+    }
+    @keyframes spinFade {
+        0% { opacity: 0; transform: rotate(0deg) scale(0.5); }
+        100% { opacity: 1; transform: rotate(0deg) scale(1); }
+    }
+
+    /* Background Box */
+    #c1{ 
+        border-radius: 20px;
+        background-repeat: no-repeat;
+        margin-top: 100px;
+    }
+    html, body {
+    scroll-behavior: smooth;
+    height: 100%;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+
+    body{
+        display: flex;
+        margin: 0px;
+        background-repeat: no-repeat;
+        background-size: cover;
+        min-height: 2000px;
+    }
+main {
+    flex: 1;
+}
+    
+/* === BODY === */
+body{
+    background: url('99.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+}
+
+/* === CHECKOUT CONTAINER === */
+.container {
+    background: white;
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+h2 { margin-bottom: 10px; font-size: 28px; text-align:center; }
+
+/* === CART ITEM === */
+.cart-item {
+    display: flex;
+    align-items: center;
+    background: #fff4e6;
+    border-left: 6px solid #d2691e;
+    margin-bottom: 12px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.cart-item img {
+    width: 70px;
+    height: 70px;
+    border-radius: 12px;
+    margin-right: 15px;
+    object-fit: cover;
+    border: 2px solid #d2691e;
+}
+.item-info { flex: 1; }
+.item-info h4 { margin-bottom: 5px; }
+.delete-btn {
+    background: #d2691e;
+    border: none;
+    padding: 6px 10px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* === TOTAL & FORM === */
+#total {
+    font-size: 20px;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #000;
+}
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #999;
+    margin-top: 12px;
+}
+.submit-btn {
+    background: #3e1d1d;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    margin-top: 15px;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.submit-btn:hover {
+    background: #d2691e;
+    transform: scale(1.06);
+}
+#thankyou-msg {
+    display: none;
+    color: green;
+    font-size: 22px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* === DATETIME === */
+#datetime {
+    position: fixed;
+    top: 90px;
+    left: 50%;
+    transform: translateX(-175%);
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    color: #ffffff;
+    background: rgba(59, 29, 29, 0.95);
+    border-radius: 999px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+/* === GO TO TOP/BOTTOM === */
+#goTop, #goBottom {
+    position: fixed;
+    width: 55px;
+    height: 55px;
+    background: linear-gradient(135deg, #3e1d1d, #6b3b3b);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+    z-index: 1000;
+}
+#goTop { bottom: 30px; right: 25px; display:none; }
+#goBottom { top: 120px; right: 25px; }
+#goTop:hover, #goBottom:hover {
+    background: linear-gradient(135deg, #d2691e, #ff8c42);
+    transform: scale(1.15);
+}
+
+/* === FOOTER === */
+.modern-footer {
+    background: linear-gradient(135deg, #2b1313, #3e1d1d);
+    color: #eee;
+    padding-top: 60px;
+    margin-top: 40px;
+}
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+.footer-col h3, .footer-col h4 {
+    color: #ffcc7a;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+.footer-col p,
+.footer-col a {
+    color: #ddd;
+    font-size: 15px;
+    line-height: 1.8;
+    text-decoration: none;
+    display: block;
+}
+.footer-col a:hover {
+    color: #ff8c42;
+    transform: translateX(5px);
+    transition: 0.3s;
+}
+.social-icons i {
+    margin-right: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    color: #ffcc7a;
+    transition: 0.3s;
+}
+.social-icons i:hover {
+    color: #ff8c42;
+    transform: scale(1.2);
+}
+.footer-bottom {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 14px;
+    color: #ccc;
+}
+</style>
+</head>
+
+<body background="tt.jfif">
+
+<header>
+  <div class="container2">
+    <div class="logo">Salt&Pepper</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="chekbox.html">📞Order</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+
+
+
+
+<div class="container">
+    <h2>Checkout</h2>
+    <h3>Your Cart:</h3>
+    <ul id="cart-list"></ul>
+    <p id="total">Total: 0 EGP</p>
+
+    <form id="checkout-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <textarea rows="3" placeholder="Address" required></textarea>
+        <button class="submit-btn" type="submit">Submit Order</button>
+    </form>
+
+    <p id="thankyou-msg">✔ شكراً! تم استلام طلبك.</p>
+</div>
+<!-- CART SCRIPT -->
+<script>
+let cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+let cartList = document.getElementById("cart-list");
+let totalEl = document.getElementById("total");
+
+function updateCart() {
+    cartList.innerHTML = "";
+    let total = 0;
+    cartItems.forEach((item, index) => {
+    console.log(item);
+        total += item.price;
+        let li = document.createElement("li");
+        li.classList.add("cart-item");
+        li.innerHTML = `
+            <img src="${item.img}" alt="${item.name}">
+            <div class="item-info">
+                <h4>${item.name}</h4>
+                <p>${item.price} EGP</p>
+            </div>
+            <button class="delete-btn" onclick="deleteItem(${index})">X</button>
+        `;
+        cartList.appendChild(li);
+    });
+    totalEl.textContent = "Total: " + total + " EGP";
+}
+
+function deleteItem(index) {
+    cartItems.splice(index, 1);
+    localStorage.setItem("cartItems", JSON.stringify(cartItems));
+    updateCart();
+}
+
+// تحديث الكارت عند تحميل الصفحة
+
+    
+// FORM SUBMISSION
+const form = document.getElementById("checkout-form");
+const msg = document.getElementById("thankyou-msg");
+form.addEventListener("submit", function(e) {
+    e.preventDefault();
+    cartItems = [];
+    localStorage.setItem("cartItems", JSON.stringify(cartItems));
+    localStorage.removeItem("cartItems")
+    updateCart();
+    form.reset();
+    msg.style.display = "block";
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    updateCart();
+});
+</script>
+
+
+<footer class="modern-footer">
+    <div class="footer-container">
+        <div class="footer-col">
+            <h3>Salt & Pepper</h3>
+            <p>Fine dining experience with delicious flavors and cozy atmosphere.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="contactus.html">Contact</a>
+            <a href="chekbox.html">📞Order</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p><i class="fa-solid fa-phone"></i> +20 123 456 789</p>
+            <p><i class="fa-solid fa-location-dot"></i> Cairo, Egypt</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 Salt & Pepper
+    </div>
+</footer>
+</body>
+</html>
